@@ -1,0 +1,16 @@
+{
+  "features": [
+    "home_team",
+    "away_team",
+    "venue",
+    "ladder_current",
+    "ladder_previous",
+    "elo",
+    "distance",
+    "player_rating",
+    "rolling_wins",
+    "rolling_percentage",
+    "top_10"
+  ],
+  "n_features": 11
+}

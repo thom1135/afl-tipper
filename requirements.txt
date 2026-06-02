@@ -1,0 +1,7 @@
+geopy
+requests
+pandas
+python-dotenv
+scikit-learn
+tqdm
+colorama

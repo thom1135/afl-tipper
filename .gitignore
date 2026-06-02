@@ -1,0 +1,11 @@
+# Python-specific
+*.pyc
+*.pyo
+__pycache__/
+
+# Virtual environment
+venv/
+.env
+
+# SQLite database
+db/afl.db
